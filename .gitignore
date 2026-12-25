@@ -1,0 +1,52 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android / Gradle
+.gradle/
+.idea/
+.kotlin/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration and secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# Backups and archives
+*_backup_*/
+*_BACKUP_*/
+dev_archive/
+throne_api_inspect/
+xray_legacy_backup/
+NEBULA_TRAFFIC_PATCH_BACKUP_*/
+
+# Local files
+*.lnk
+nebula_tcp_debug.txt
+
+# Source backups
+*.bak
+*.bak_*
+*.before-*
+*.before_*
+*.after_*
+*.broken_*
