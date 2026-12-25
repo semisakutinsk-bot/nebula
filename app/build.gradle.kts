@@ -1,4 +1,4 @@
-﻿import java.util.Properties
+import java.util.Properties
 
 
 plugins {
@@ -50,7 +50,6 @@ android {
             }
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }
